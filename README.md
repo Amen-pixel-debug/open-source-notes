@@ -1,4 +1,4 @@
 # open-source-notes
-open-source-notes
+open-source-notes-cours
  
  
